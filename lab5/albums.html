@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UBEL - Альбомы</title>
     <link rel="stylesheet" href="style.css">
+    <script src="albums.js" defer></script>
 </head>
 <body>
 
@@ -35,6 +36,13 @@
             <div><h3>Нормальная музыка</h3><p>2026 - 8 треков</p></div>
         </article>
     </div>
+
+    <h2>Данные с сервера</h2>
+    <p id="albums-status" class="request-status" role="status">Загрузка данных...</p>
+    <table class="server-albums">
+        <thead><tr><th>Название</th><th>Год</th><th>Количество треков</th></tr></thead>
+        <tbody id="server-albums-body"></tbody>
+    </table>
 </main>
 
 <footer>

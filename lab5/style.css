@@ -203,3 +203,36 @@ footer {
         gap: 10px;
     }
 }
+
+
+.field-hint {
+    min-height: 16px;
+    color: var(--table-heading-color);
+    font-size: 12px;
+}
+
+.invalid-field {
+    border: 1px solid #c62828 !important;
+}
+
+.request-status {
+    font-size: 14px;
+}
+
+.server-albums {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white-color);
+}
+
+.server-albums th,
+.server-albums td {
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    text-align: left;
+}
+
+.server-albums th {
+    background-color: var(--table-heading-color);
+    color: var(--white-color);
+}

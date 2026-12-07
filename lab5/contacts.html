@@ -36,23 +36,27 @@
     </p>
 
     <h2>Форма обратной связи</h2>
-    <form class="contact-form" id="contact-form"
-          action="https://httpbin.org/post" method="post" target="_blank">
+    <form class="contact-form" id="contact-form" novalidate>
         <label for="name">Имя:</label>
         <input type="text" id="name" name="name" required>
+        <small class="field-hint" id="name-hint"></small>
 
         <label for="email">Электронная почта:</label>
         <input type="email" id="email" name="email" required>
+        <small class="field-hint" id="email-hint"></small>
 
         <label for="message">Сообщение:</label>
         <textarea id="message" name="message" rows="4" required></textarea>
+        <small class="field-hint" id="message-hint"></small>
 
         <label class="agreement">
             <input type="checkbox" name="agreement" value="Да" required>
             Согласен на обработку данных
         </label>
+        <small class="field-hint" id="agreement-hint"></small>
 
         <button type="submit">Отправить</button>
+        <p id="form-status" class="request-status" role="status"></p>
     </form>
 </main>
 
